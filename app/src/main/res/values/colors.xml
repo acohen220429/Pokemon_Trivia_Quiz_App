@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pokemon Inspired Colors -->
+    <color name="pokemon_red">#DC0A2D</color>
+    <color name="pokemon_red_dark">#B00824</color>
+    <color name="pokemon_yellow">#FFCB05</color>
+    <color name="pokemon_yellow_dark">#D4A600</color>
+    <color name="pokemon_blue">#3B4CCA</color>
+    <color name="pokemon_blue_dark">#2A3A9E</color>
+    <color name="pokemon_bg">#F4F5F7</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#555555</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="correct_green">#2E7D32</color>
+    <color name="correct_green_bg">#E8F5E9</color>
+    <color name="incorrect_red">#C62828</color>
+    <color name="incorrect_red_bg">#FFEBEE</color>
+</resources>

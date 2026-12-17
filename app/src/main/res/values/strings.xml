@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Pokemon Trivia Quiz</string>
+    <string name="welcome_title">POKÉMON TRIVIA QUIZ</string>
+    <string name="welcome_subtitle">Welcome, Trainer!</string>
+    <string name="welcome_message">Test your Pokémon knowledge across names, types, and facts. Customize your difficulty and quiz length in Preferences!</string>
+
+    <string name="player_name_label">Trainer Name (Optional)</string>
+    <string name="player_name_hint">e.g. Ash Ketchum</string>
+
+    <string name="start_quiz">START QUIZ</string>
+    <string name="preferences">Preferences</string>
+    <string name="help">Help</string>
+
+    <string name="select_option_warning">Please select an answer before continuing!</string>
+
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="trainer_greeting">Trainer: %1$s</string>
+    <string name="next_question">NEXT QUESTION</string>
+    <string name="continue_button">CONTINUE</string>
+    <string name="finish_quiz">FINISH QUIZ</string>
+
+    <string name="quiz_completed">Quiz Completed!</string>
+    <string name="score_summary">%1$s, your final score is %2$d out of %3$d!</string>
+    <string name="return_home">RETURN HOME</string>
+    <string name="share_score">SHARE SCORE</string>
+    <string name="share_title">Share your Pokémon Trivia Score</string>
+
+    <string name="score_rank_master">Master Trainer! Exceptional Pokémon knowledge!</string>
+    <string name="score_rank_expert">Great Job! You really know your Pokémon!</string>
+    <string name="score_rank_apprentice">Good effort! Keep studying the Pokédex!</string>
+    <string name="score_rank_novice">Keep practicing trainer!</string>
+
+    <string name="feedback_correct">Correct! +1 Point</string>
+    <string name="feedback_incorrect">Incorrect! The correct answer is: %1$s</string>
+
+    <string name="preferences_title">QUIZ PREFERENCES</string>
+    <string name="pref_difficulty_title">Quiz Difficulty</string>
+    <string name="pref_difficulty_desc">Select how challenging you want your trivia questions to be.</string>
+    <string name="pref_diff_easy">Easy</string>
+    <string name="pref_diff_medium">Medium</string>
+    <string name="pref_diff_hard">Hard</string>
+
+    <string name="pref_length_title">Quiz Length</string>
+    <string name="pref_length_desc">Choose the number of questions in each quiz session.</string>
+    <string name="pref_length_6">6 Questions</string>
+    <string name="pref_length_12">12 Questions</string>
+
+    <string name="pref_feedback_title">Answer Feedback</string>
+    <string name="pref_feedback_desc">Show whether your answer was correct immediately after choosing.</string>
+    <string name="pref_feedback_on">Feedback Enabled</string>
+    <string name="pref_feedback_off">Feedback Disabled</string>
+
+    <string name="save_preferences">SAVE PREFERENCES</string>
+    <string name="preferences_saved">Preferences saved!</string>
+
+    <string name="help_title">HELP &amp; GUIDE</string>
+    <string name="help_about_header">About the App</string>
+    <string name="help_about_body">Pokémon Trivia Quiz is an offline trivia game designed to test your knowledge of Pokémon names, types, evolutions, and facts. No account creation or internet connection is required.</string>
+
+    <string name="help_howtoplay_header">How to Play</string>
+    <string name="help_howtoplay_body">1. Enter your Trainer Name on the Home screen (optional).\n2. Tap Start Quiz to begin.\n3. Read each question carefully and select one of the four multiple-choice options.\n4. Tap NEXT QUESTION to submit your choice.</string>
+
+    <string name="help_scoring_header">Scoring System</string>
+    <string name="help_scoring_body">• Each correct answer earns 1 point.\n• No points are deducted for wrong answers.\n• After answering all questions, your final score and Trainer Rank will be calculated and displayed.</string>
+
+    <string name="help_preferences_header">Preferences Options</string>
+    <string name="help_preferences_body">• Difficulty: Choose between Easy (starter trivia), Medium, or Hard (expert stats &amp; lore).\n• Quiz Length: Select a 6-question quick quiz or a 12-question full challenge.\n• Answer Feedback: Enable to instantly view if your answer was right or wrong before advancing.</string>
+
+    <string name="back_to_home">BACK TO HOME</string>
+</resources>
